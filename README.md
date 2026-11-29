@@ -125,8 +125,6 @@ Playback resumes where you left off.
   snapped to the main window move with it. Turn this off in Preferences → Display.
 - Crisp redrawn icons and lit LED buttons at any screen size.
 
-![Black2 skin](screenshots/main-black.png)
-
 ![Window styles](screenshots/styles.png)
 
 ## Questions and feedback
