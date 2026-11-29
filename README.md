@@ -33,15 +33,18 @@ Updates are signed, and JJ-Audio installs only files that match the signature.
 
 ### Music
 
-- Plays MP3, AAC / M4A, OGG, Opus, FLAC, WAV, APE, WavPack and more, plus tracker modules (MOD, S3M, XM, IT, UMX).
-- Albums and playlists, repeat and shuffle, A-B repeat, sleep timer and alarm.
+- Plays MP3, AAC / M4A / M4B, OGG, Opus, FLAC, WAV, APE, WavPack, WMA, Musepack, TTA, TAK, DSD (DSF / DFF),
+  MKA, AC3, DTS, AMR and more, plus tracker modules (MOD, S3M, XM, IT, UMX).
+- Albums and playlists, repeat and shuffle, A-B repeat, sleep timer and alarm. The album manager marks the
+  song that is playing.
 - Internet radio, with a built-in station search (see below).
 - Audio CDs: play, look up track names and rip to files.
 - Records what you hear to a file.
 
 ### Internet radio
 
-Right-click the main window and choose **기능 → 인터넷 방송 찾기** (Tools → Find internet radio). Search by
+Right-click the main window and choose **기능 → 인터넷 방송 찾기** (Tools → Find internet radio), or use
+**인터넷 방송 추가** (Add internet radio, Ctrl+R) in the album manager. Search by
 name, country or genre and double-click a station to listen. The list comes from
 [radio-browser.info](https://www.radio-browser.info). The Korean broadcasters KBS, MBC and SBS are listed
 first and play through their official streams.
@@ -51,8 +54,9 @@ first and play through their official streams.
 ### Sound
 
 - 20-band equalizer with presets, reverb, 3D surround, wide stereo and bass boost.
-- Extra effects such as headphone crossfeed, automatic volume levelling, and speed and key change.
-  Open them with the icon next to **Wide** on the sound effects panel.
+- Extra effects: headphone virtual surround, headphone crossfeed, room reverb from impulse response files,
+  automatic volume levelling, preamp with limiter, and speed and key change.
+  Open them with the fader icon next to **Wide** on the sound effects panel.
 
 ### Spectrum and lyrics
 
@@ -69,7 +73,9 @@ first and play through their official streams.
 ### MIDI, karaoke, retro and game music
 
 - MIDI and karaoke files with lyrics, through Windows or a **SoundFont (SF2)** of your choice
-  (Preferences → MIDI output device → SoundFont).
+  (Preferences → MIDI output device → SoundFont). The SoundFont player has GS reverb and chorus.
+- Also plays game MIDI formats: Doom MUS, HMP and XMI.
+- Shows the notes being played on a piano keyboard, following key changes.
 - AdLib and other chip music (IMS, ROL, SOP, CMF, VGM, Furnace and more), with a choice of sound chip
   emulators: Nuked OPL3, DOSBox, MAME, Ken Silverman, ymfm, and the transistor-level YMF262-LLE and
   YM3812-LLE (very accurate, but they need a fast PC).
@@ -80,10 +86,14 @@ first and play through their official streams.
 ### Video, DVD and Blu-ray
 
 - Plays common video files (MP4, MKV, AVI, TS and more), including 4K and HDR video.
-- Subtitles from SMI, SRT and ASS files, or built into the video.
+- Subtitles from SMI, SRT and ASS files, or built into the video. ASS subtitles keep their fonts, colors and
+  positions.
+- Deinterlacing for TV recordings and DVDs.
 - DVDs from an ISO image or a `VIDEO_TS` folder, with the disc menu, titles, chapters, audio tracks and subtitles.
 - Blu-ray discs from an ISO image or a `BDMV` folder, with titles, chapters, audio tracks and subtitles.
   Blu-ray menus are not shown, and copy-protected discs cannot be played.
+- The **비디오CD** (Video CD) button opens a DVD or Blu-ray from a disc drive or a mounted ISO image.
+  When more than one is found, pick it from a menu. Eject unmounts a mounted image.
 
 | Video with seek bar and subtitles | Playback info (Tab) |
 |---|---|
@@ -111,6 +121,9 @@ Playback resumes where you left off.
 - The original Jet-Audio skins (Default, Gold, Silver, Ivory, White, Gold2, Silver2, Black2) and a Classic Amp skin.
 - Menus and dialogs can look like Windows 3.1, 95, 98, 2000, OS/2, Mac OS, BeOS and more.
 - Remote control window, tray icon and global hotkeys.
+- Windows snap like magnets to the screen edges and to each other while you move or resize them. Windows
+  snapped to the main window move with it. Turn this off in Preferences → Display.
+- Crisp redrawn icons and lit LED buttons at any screen size.
 
 ![Black2 skin](screenshots/main-black.png)
 
