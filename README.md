@@ -118,7 +118,7 @@ Playback resumes where you left off.
 
 - **Screen size:** JJ-Audio follows the Windows display scale. To make it bigger or smaller, right-click the
   main window and choose **모양 → 화면 크기** (Look → Screen size), from 100% to 300%.
-- The original Jet-Audio skins (Default, Gold, Silver, Ivory, White, Gold2, Silver2, Black2) and a Classic Amp skin.
+- The original Jet-Audio skins: Default, Gold, Silver, Ivory, White, Gold2 and Silver2.
 - Menus and dialogs can look like Windows 3.1, 95, 98, 2000, OS/2, Mac OS, BeOS and more.
 - Remote control window, tray icon and global hotkeys.
 - Windows snap like magnets to the screen edges and to each other while you move or resize them. Windows
