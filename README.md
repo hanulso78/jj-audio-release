@@ -39,6 +39,9 @@ Updates are signed, and JJ-Audio installs only files that match the signature.
   song that is playing.
 - Internet radio, with a built-in station search (see below).
 - Audio CDs: play, look up track names and rip to files.
+- Burn an audio CD that plays in any CD player: right-click the main window and choose **기능 → 오디오 CD 굽기**
+  (Tools → Burn audio CD). Songs that would not fit on the inserted disc turn red, and burning stays off until
+  they fit.
 - Records what you hear to a file.
 
 ### Internet radio
@@ -87,7 +90,9 @@ first and play through their official streams.
 
 - Plays common video files (MP4, MKV, AVI, TS and more), including 4K and HDR video.
 - Subtitles from SMI, SRT and ASS files, or built into the video. ASS subtitles keep their fonts, colors and
-  positions.
+  positions, and so do SMI and SRT subtitles that carry position, size and color tags.
+- Drop a subtitle file on the video to use it. After adjusting the subtitle sync (`,` / `.`), save the subtitle
+  file with the new timing from the right-click menu (**자막 → 싱크 맞춘 자막 파일 저장**).
 - Deinterlacing for TV recordings and DVDs.
 - DVDs from an ISO image or a `VIDEO_TS` folder, with the disc menu, titles, chapters, audio tracks and subtitles.
 - Blu-ray discs from an ISO image or a `BDMV` folder, with titles, chapters, audio tracks and subtitles.
@@ -101,6 +106,10 @@ first and play through their official streams.
 
 Move the mouse to the bottom of the video to show the seek bar. Right-click the video for every option.
 Playback resumes where you left off.
+
+When you open a video from Windows Explorer, only the video window appears. To bring up the main window, open the
+video window's window menu (the box at the top left, or right-click the title bar) and choose **메인 창 보이기**
+(Show main window).
 
 | Key | Action |
 |---|---|
