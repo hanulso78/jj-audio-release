@@ -43,6 +43,9 @@ Updates are signed, and JJ-Audio installs only files that match the signature.
   (Tools → Burn audio CD). Songs that would not fit on the inserted disc turn red, and burning stays off until
   they fit.
 - Records what you hear to a file.
+- Album art window: shows the picture inside the song file, or `cover.jpg` from the same folder. Right-click the
+  main window and choose **창 → 앨범 그림 창 숨기기/보기** (Window → Show/hide album art).
+- Recent files menu (**최근 연 파일**) in the right-click menu.
 
 ### Internet radio
 
@@ -104,8 +107,13 @@ first and play through their official streams.
 |---|---|
 | ![Video](screenshots/video.png) | ![Playback info](screenshots/video-info.png) |
 
-Move the mouse to the bottom of the video to show the seek bar. Right-click the video for every option.
-Playback resumes where you left off.
+Move the mouse to the bottom of the video to show the seek bar, with a small preview of the moment under the
+mouse. Right-click the video for every option. Playback resumes where you left off, and the screen stays on while
+a video is playing.
+
+- **Bookmarks:** press K to mark the current position. Bookmarks show on the seek bar and in the **책갈피** menu.
+- **Mini window:** press N to keep the video in a corner of the screen, always on top.
+- **Save a clip:** set a range with `[` and `]`, then press Ctrl+S to save it as a GIF or MP4.
 
 When you open a video from Windows Explorer, only the video window appears. To bring up the main window, open the
 video window's window menu (the box at the top left, or right-click the title bar) and choose **메인 창 보이기**
@@ -121,6 +129,10 @@ video window's window menu (the box at the top left, or right-click the title ba
 | X / C / Z | Slower / faster / normal speed |
 | `,` / `.` | Subtitle earlier / later |
 | Ctrl+E | Save a snapshot |
+| K, Ctrl+K | Bookmark this position / manage bookmarks |
+| N | Mini window (Esc to leave) |
+| `[` / `]`, `\` | Start / end of the A-B range, clear it |
+| Ctrl+S | Save the range as a GIF or MP4 |
 | Tab | Playback info |
 
 ### Looks
@@ -129,7 +141,8 @@ video window's window menu (the box at the top left, or right-click the title ba
   main window and choose **모양 → 화면 크기** (Look → Screen size), from 100% to 300%.
 - The original Jet-Audio skins: Default, Gold, Silver, Ivory, White, Gold2 and Silver2.
 - Menus and dialogs can look like Windows 3.1, 95, 98, 2000, OS/2, Mac OS, BeOS and more.
-- Remote control window, tray icon and global hotkeys.
+- Remote control window, tray icon and global hotkeys, and previous / play / next buttons in the taskbar preview.
+- Dialogs remember their size and splitter positions.
 - Windows snap like magnets to the screen edges and to each other while you move or resize them. Windows
   snapped to the main window move with it. Turn this off in Preferences → Display.
 - Crisp redrawn icons and lit LED buttons at any screen size.
